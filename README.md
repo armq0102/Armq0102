@@ -1,6 +1,6 @@
 # Anthony Martinez Quintero
 
-Estudiante en etapa final de Tecnología en Análisis y Desarrollo de Software (ADSO) del SENA, en búsqueda de una oportunidad para realizar mis prácticas profesionales.
+Estudiante en etapa final del programa de Tecnólogo en Análisis y Desarrollo de Software (ADSO) del SENA, en búsqueda de una oportunidad para realizar mis prácticas profesionales.
 
 Durante mi formación he trabajado fundamentos de programación, desarrollo web, bases de datos, análisis de requerimientos, control de versiones con Git y analítica de datos. En mis proyectos académicos he utilizado JavaScript, HTML, CSS, Node.js, Express y MongoDB.
 
